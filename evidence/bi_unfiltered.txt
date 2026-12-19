@@ -1,0 +1,12 @@
+ revenue | purchases | qty | avg_check 
+---------+-----------+-----+-----------
+ 1332.50 |       143 | 388 |      9.32
+(1 row)
+
+ store_name | revenue | purchases 
+------------+---------+-----------
+ Store A    |  426.80 |        51
+ Store B    |  456.00 |        49
+ Store C    |  449.70 |        43
+(3 rows)
+

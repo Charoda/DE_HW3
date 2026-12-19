@@ -1,0 +1,19 @@
+ sale_date  | store_name | product_name | purchases | qty | revenue 
+------------+------------+--------------+-----------+-----+---------
+ 2026-01-01 | Store A    | Bread        |         2 |   3 |    6.00
+ 2026-01-01 | Store A    | Milk         |         1 |   2 |    3.00
+ 2026-01-02 | Store A    | Milk         |         1 |   1 |    1.50
+ 2026-01-02 | Store B    | Milk         |         1 |   3 |    4.50
+ 2026-01-03 | Store A    | Bread        |         1 |   2 |    4.00
+ 2026-01-03 | Store A    | Butter       |         1 |   2 |    9.00
+ 2026-01-03 | Store A    | Juice        |         1 |   1 |    2.80
+ 2026-01-03 | Store A    | Milk         |         2 |   6 |    9.00
+ 2026-01-03 | Store B    | Butter       |         1 |   5 |   22.50
+ 2026-01-03 | Store B    | Milk         |         3 |  10 |   15.00
+ 2026-01-03 | Store C    | Cheese       |         1 |   3 |   18.00
+ 2026-01-03 | Store C    | Juice        |         2 |   5 |   14.00
+ 2026-01-04 | Store A    | Bread        |         1 |   3 |    6.00
+ 2026-01-04 | Store A    | Cheese       |         1 |   4 |   24.00
+ 2026-01-04 | Store A    | Juice        |         1 |   3 |    8.40
+(15 rows)
+

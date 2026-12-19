@@ -1,0 +1,56 @@
+Pager usage is off.
+    relation    | rows 
+----------------+------
+ dm.sales_daily |   42
+ ods.product    |   15
+ ods.purchase   |   63
+ ods.store      |    3
+ stg.batch      |    7
+ stg.reject     |    2
+(6 rows)
+
+     batch_id     |     source_file      | row_count | rejected_count 
+------------------+----------------------+-----------+----------------
+ batch_2026-01-01 | batch_2026-01-01.csv |         2 |              0
+ batch_2026-01-02 | batch_2026-01-02.csv |         4 |              1
+ batch_2026-01-03 | batch_2026-01-03.csv |        12 |              0
+ batch_2026-01-04 | batch_2026-01-04.csv |        13 |              0
+ batch_2026-01-05 | batch_2026-01-05.csv |        15 |              1
+ batch_2026-01-06 | batch_2026-01-06.csv |         9 |              0
+ batch_2026-01-07 | batch_2026-01-07.csv |        10 |              0
+(7 rows)
+
+ purchases | unique_keys | qty | revenue 
+-----------+-------------+-----+---------
+        63 |          63 | 160 |  495.00
+(1 row)
+
+ mart_rows | unique_keys | purchases | qty | revenue 
+-----------+-------------+-----------+-----+---------
+        42 |          42 |        63 | 160 |  495.00
+(1 row)
+
+ sale_date  | store_name | product_name | purchases | qty | revenue 
+------------+------------+--------------+-----------+-----+---------
+ 2026-01-01 | Store A    | Bread        |         2 |   3 |    6.00
+ 2026-01-01 | Store A    | Milk         |         1 |   2 |    3.00
+ 2026-01-02 | Store A    | Milk         |         1 |   1 |    1.50
+ 2026-01-02 | Store B    | Milk         |         1 |   3 |    4.50
+ 2026-01-03 | Store A    | Bread        |         1 |   2 |    4.00
+ 2026-01-03 | Store A    | Butter       |         1 |   2 |    9.00
+ 2026-01-03 | Store A    | Juice        |         1 |   1 |    2.80
+ 2026-01-03 | Store A    | Milk         |         2 |   6 |    9.00
+ 2026-01-03 | Store B    | Butter       |         1 |   5 |   22.50
+ 2026-01-03 | Store B    | Milk         |         3 |  10 |   15.00
+ 2026-01-03 | Store C    | Cheese       |         1 |   3 |   18.00
+ 2026-01-03 | Store C    | Juice        |         2 |   5 |   14.00
+ 2026-01-04 | Store A    | Bread        |         1 |   3 |    6.00
+ 2026-01-04 | Store A    | Cheese       |         1 |   4 |   24.00
+ 2026-01-04 | Store A    | Juice        |         1 |   3 |    8.40
+ 2026-01-04 | Store A    | Milk         |         1 |   4 |    6.00
+ 2026-01-04 | Store B    | Bread        |         1 |   2 |    4.00
+ 2026-01-04 | Store B    | Cheese       |         2 |   5 |   30.00
+ 2026-01-04 | Store B    | Eggs         |         1 |   2 |    6.40
+ 2026-01-04 | Store C    | Eggs         |         4 |  14 |   44.80
+(20 rows)
+

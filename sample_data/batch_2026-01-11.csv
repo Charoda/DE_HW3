@@ -1,0 +1,15 @@
+store_name,address,product_name,price,quantity,amount,purchased_at
+Store B,Side St 2,Cheese,6.00,4,24.00,2026-01-11 10:10:00
+Store B,Side St 2,Juice,2.80,1,2.80,2026-01-11 10:20:00
+Store A,Main St 1,Cheese,6.00,2,12.00,2026-01-11 10:40:00
+Store B,Side St 2,Butter,4.50,5,22.50,2026-01-11 13:00:00
+Store B,Side St 2,Cheese,6.00,3,18.00,2026-01-11 15:45:00
+Store C,Park Ave 3,Cheese,6.00,4,24.00,2026-01-11 16:00:00
+Store C,Park Ave 3,Eggs,3.20,2,6.40,2026-01-11 16:00:00
+Store C,Park Ave 3,Butter,4.50,5,22.50,2026-01-11 17:10:00
+Store A,Main St 1,Butter,4.50,2,9.00,2026-01-11 18:50:00
+Store B,Side St 2,Cheese,6.00,2,12.00,2026-01-11 18:50:00
+Store A,Main St 1,Milk,1.50,2,3.00,2026-01-11 19:30:00
+Store A,Main St 1,Eggs,3.20,4,12.80,2026-01-11 20:20:00
+Store A,Main St 1,Milk,1.50,3,4.50,2026-01-11 20:20:00
+Store B,Side St 2,Butter,4.50,4,18.00,2026-01-11 20:40:00
